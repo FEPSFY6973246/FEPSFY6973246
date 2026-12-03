@@ -102,7 +102,6 @@
     The best evidence is from NASAs Hyper-X programme. The unpiloted X-43A hit Mach 6.8 in March 2004. Mach 9.6 in November 2004 (NASA, 2025). This is still the world record for an air-breathing vehicle. It employed a scramjet—a supersonic combustion ramjet with supersonic air flow through the engine (NASA, 2025). The only thing that distinguishes the scramjet from a rocket is that it draws oxygen from the air rather than having it aboard the vessel. This can lead to a smaller and lighter vehicle or to a greater payload (NASA, 2025). This is important because up until the Hyper X programme, scramjet tech has only been demonstrated in wind tunnels and in simulations (NASA, 2025). The problem of air-breathing engines is that at such high speeds, they must take in and combust the air, according to Urzay (2018). He also says that such vehicles may be utilized to civil transport them over long distances at very high speeds. However, the achievement was very limited. The scramjet could only be flown for 10 seconds. No vehicles were recovered; each was constructed for a single flight (NASA, 2025). The program was $230m, with NASA (2025) stating that no flight test has gone past Mach 9.6.
   </p>
 
-  <!-- Figure 1: chart (worksheet H3, LO 3.2) -->
   <div id="chart_div" style="width: 600px; max-width: 100%; height: 400px;"></div>
   <p class="ex1">Figure 1: Speeds of the two X-43A flights in 2004 and the LAPCAT A2 design speed. Sources: NASA (2025); Verstraete, Sharifzadeh and Hendrick (2012).</p>
 
@@ -196,24 +195,23 @@
 
   <hr>
 
-  <!-- ////////////////////////////// Presentation (worksheet H4) ////////////////////////////// -->
+ 
   <p>Conference Presentation: Is Hypersonic Passenger Flight Viable with Current Technology?</p>
   <video src="ENG0018 Presentation.mp4" width="800" height="450" controls>
   </video>
 
-  <!-- ////////////////////////////// Chart script (worksheet H3, LO 3.2) ////////////////////////////// -->
   <script type="text/javascript">
-    // Load the corechart package and set a callback function
+    
     google.charts.load('current', { 'packages': ['corechart'] });
     google.charts.setOnLoadCallback(drawChart);
 
-    // Callback function to draw the column chart
+  
     function drawChart() {
-      // Speeds taken from NASA (2025) and Verstraete, Sharifzadeh and Hendrick (2012)
+    
       var data = new google.visualization.DataTable();
       data.addColumn('string', 'Vehicle');
       data.addColumn('number', 'Speed (Mach)');
-      data.addColumn({ type: 'string', role: 'style' }); // gives each column its own colour
+      data.addColumn({ type: 'string', role: 'style' }); 
       data.addRows([
         ['X-43A (March 2004)', 6.8, '#3366cc'],
         ['X-43A (November 2004)', 9.6, '#dc3912'],
@@ -242,8 +240,8 @@
 
   <script>
     async function getLastUpdatedTime() {
-      const username = 'YOUR_GITHUB_USERNAME';   // replace with your own details
-      const repo = 'YOUR_REPOSITORY_NAME';       // replace with your own details
+      const username = 'FEPSFY6973246';  
+      const repo = 'FEPSFY6973246';      
 
       const url = `https://api.github.com/repos/${username}/${repo}/commits`;
 
@@ -284,18 +282,17 @@
   <hr>
 
   <script>
-    // Function to calculate the word count for a specified section
+  
     function displayWordCount(sectionId) {
-      // Get the text content from the specified section
+     
       const text = document.getElementById(sectionId).textContent;
-      // Split text into words based on spaces and filter out any empty strings
+    
       const wordArray = text.trim().split(/\s+/);
-      // Return the word count for summing purposes
+   
       return wordArray.length;
     }
 
-    // Function to calculate and display total word count from selected sections
-    // (Introduction, Analysis and discussion, Conclusion: after the Abstract, before the References)
+
     function displayTotalWordCount() {
       const IntroductionCount = displayWordCount("Introduction_InText");
       const Analysis1Count = displayWordCount("Analysis_InText_1");
@@ -304,14 +301,12 @@
       const Analysis4Count = displayWordCount("Analysis_InText_4");
       const ConclusionCount = displayWordCount("Conclusion_InText");
 
-      // Calculate the sum of all selected sections
       const totalWordCount = IntroductionCount + Analysis1Count + Analysis2Count + Analysis3Count + Analysis4Count + ConclusionCount;
 
-      // Display the total word count
       document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
     }
 
-    // Run both functions when the page loads (addEventListener so neither replaces the other)
+
     window.addEventListener('load', getLastUpdatedTime);
     window.addEventListener('load', displayTotalWordCount);
   </script>
