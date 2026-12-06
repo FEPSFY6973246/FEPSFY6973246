@@ -11,48 +11,56 @@
   </head>
   
 </html>
+ <!-- style for tables (worksheet H2, step 10) -->
+  <style>
+    table {
+      font-family: arial, sans-serif;
+      border-collapse: collapse;
+      width: 60%;
+    }
+    td, th {
+      border: 1px solid #dddddd;
+      text-align: left;
+      padding: 8px;
+    }
+    tr:nth-child(even) {
+      background-color: #dddddd;
+    }
+  </style>
 
-    <!-- style for tables -->
-    <style>
-      table {
-        font-family: arial, sans-serif;
-        border-collapse: collapse;
-        width: 30%;
-      }
+  <!-- paragraph indent (worksheet H2, step 11) -->
+  <style>
+    p.ex1 {
+      margin-left: 250px;
+    }
+    /* Table 1: indent it to line up with the paragraph text */
+    p.ex1 + table {
+      margin-left: 250px;
+      width: auto;
+    }
+    @media (max-width: 800px) {
+      p.ex1 { margin-left: 0; }
+      table { width: 100%; }
+      p.ex1 + table { margin-left: 0; width: 100%; }
+    }
+  </style>
 
-      td, th {
-        border: 1px solid #dddddd;
-        text-align: left;
-        padding: 8px;
-      }
-
-      tr:nth-child(even) {
-        background-color: #dddddd;
-      }
-    </style>
-
-    <style>
-      p.ex1 {
-        margin-left: 250px;
-      }
-    </style>
-
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-
-    <style>
-      .mySlides {display:none;}
-    </style>
-
-  <hr>
-
-  </head>
+  <style>
+    .mySlides {display:none;}
+  </style>
+</head>
 
 <body style="background-color:#FFFFFF;margin-left:50px;">
 
+  <!-- ////////////////////////////// Banner and headings ////////////////////////////// -->
+  <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
+  <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
+  <h2>Student URN: YOUR_URN_HERE</h2>
+  <hr>
+  <h2 style="font-family:calibri;"><b>Conference paper: Is Hypersonic Passenger Flight Viable with Current Technology?</b></h2>
   <hr>
 
- <!-- ////////////////////////////// Table of contents ////////////////////////////// -->
+  <!-- ////////////////////////////// Table of contents ////////////////////////////// -->
   <table>
     <tr>
       <th><h3>Table of contents</h3></th>
@@ -79,7 +87,7 @@
   <!-- ////////////////////////////// Abstract ////////////////////////////// -->
   <h3 id="Abstract">Abstract</h3>
   <p class="ex1">
-A hypersonic plane is a plane that travels faster than five times the speed of sound. They can reduce their foreign travel to a couple hours. This paper proposes to explore whether hypersonic passenger transportation is feasible using current technology. It covers the evidence from NASA’s X-43A flight tests, a study of an airliner design in Europe and research into supersonic combustion. It checks if this is feasible from an environmental and money angle. The evidence suggests it would be feasible to enable air-breathing hypersonic flight. It lasts for a few seconds and only on an uncrewed, very small vehicle. A passenger service would require a vehicle that can withstand heat for several hours. They would have to be equipped with hydrogen engines that would not fail. The impact is still unknown. There is little to be said about cost in the sources. So, the answer to the question is: Yes, it is technically feasible to fly at hypersonic speeds, but not viable at the present time.
+    A hypersonic plane is a plane that travels faster than five times the speed of sound. They can reduce their foreign travel to a couple hours. This paper proposes to explore whether hypersonic passenger transportation is feasible using current technology. It covers the evidence from NASA’s X-43A flight tests, a study of an airliner design in Europe and research into supersonic combustion. It checks if this is feasible from an environmental and money angle. The evidence suggests it would be feasible to enable air-breathing hypersonic flight. It lasts for a few seconds and only on an uncrewed, very small vehicle. A passenger service would require a vehicle that can withstand heat for several hours. They would have to be equipped with hydrogen engines that would not fail. The impact is still unknown. There is little to be said about cost in the sources. So, the answer to the question is: Yes, it is technically feasible to fly at hypersonic speeds, but not viable at the present time.
   </p>
 
   <hr>
@@ -87,9 +95,9 @@ A hypersonic plane is a plane that travels faster than five times the speed of s
   <!-- ////////////////////////////// Introduction ////////////////////////////// -->
   <h3 id="Introduction">Introduction</h3>
   <p class="ex1" id="Introduction_InText">
-A trip from Brussels to Tokyo in less than three hours would seem like a film set-up. European researchers have suggested that hypersonic aircraft (ESA, n.d.) may take about this much time for a trip. According to NASA, 2025, Hypersonic is defined as faster than Mach 5, or five times the speed of sound. You can find flights from Europe to Asia Pacific that take between 16 hours. There has only been a change of little more than 1 mph has occurred in aircraft speed over the past 40 years or so, apart from Concorde. (Verstraete, Sharifzadeh and Hendrick, 2012).
+    A trip from Brussels to Tokyo in less than three hours would seem like a film set-up. European researchers have suggested that hypersonic aircraft (ESA, n.d.) may take about this much time for a trip. According to NASA, 2025, Hypersonic is defined as faster than Mach 5, or five times the speed of sound. You can find flights from Europe to Asia Pacific that take between 16 hours. There has only been a change of little more than 1 mph has occurred in aircraft speed over the past 40 years or so, apart from Concorde. (Verstraete, Sharifzadeh and Hendrick, 2012).
     <br><br>
-This paper is asking whether it is technologically feasible to have a passenger carrying hypersonic aircraft. I judge viability on three grounds: can it be built, what does it do to the environment and does it make money. It begins with an examination of flight that has been demonstrated, then investigates the issues that would have to be addressed to make a passenger aircraft fly. Finally, it examines the case of money.
+    This paper is asking whether it is technologically feasible to have a passenger carrying hypersonic aircraft. I judge viability on three grounds: can it be built, what does it do to the environment and does it make money. It begins with an examination of flight that has been demonstrated, then investigates the issues that would have to be addressed to make a passenger aircraft fly. Finally, it examines the case of money.
   </p>
 
   <hr>
@@ -99,38 +107,20 @@ This paper is asking whether it is technologically feasible to have a passenger 
 
   <h4>What has been shown?</h4>
   <p class="ex1" id="Analysis_InText_1">
-The best evidence is from NASAs Hyper-X programme. The unpiloted X-43A hit Mach 6.8 in March 2004. Mach 9.6 in November 2004 (NASA, 2025). This is still the world record for an air-breathing vehicle. It employed a scramjet—a supersonic combustion ramjet with supersonic air flow through the engine (NASA, 2025). The only thing that distinguishes the scramjet from a rocket is that it draws oxygen from the air rather than having it aboard the vessel. This can lead to a smaller and lighter vehicle or to a greater payload (NASA, 2025). This is important because up until the Hyper X programme, scramjet tech has only been demonstrated in wind tunnels and in simulations (NASA, 2025). The problem of air-breathing engines is that at such high speeds, they must take in and combust the air, according to Urzay (2018). He also says that such vehicles may be utilized to civil transport them over long distances at very high speeds. However, the achievement was very limited. The scramjet could only be flown for 10 seconds. No vehicles were recovered; each was constructed for a single flight (NASA, 2025). The program was $230m, with NASA (2025) stating that no flight test has gone past Mach 9.6.
+    The best evidence is from NASAs Hyper-X programme. The unpiloted X-43A hit Mach 6.8 in March 2004. Mach 9.6 in November 2004 (NASA, 2025). This is still the world record for an air-breathing vehicle. It employed a scramjet—a supersonic combustion ramjet with supersonic air flow through the engine (NASA, 2025). The only thing that distinguishes the scramjet from a rocket is that it draws oxygen from the air rather than having it aboard the vessel. This can lead to a smaller and lighter vehicle or to a greater payload (NASA, 2025). This is important because up until the Hyper X programme, scramjet tech has only been demonstrated in wind tunnels and in simulations (NASA, 2025). The problem of air-breathing engines is that at such high speeds, they must take in and combust the air, according to Urzay (2018). He also says that such vehicles may be utilized to civil transport them over long distances at very high speeds. However, the achievement was very limited. The scramjet could only be flown for 10 seconds. No vehicles were recovered; each was constructed for a single flight (NASA, 2025). The program was $230m, with NASA (2025) stating that no flight test has gone past Mach 9.6.
   </p>
-
-  <div id="chart_div" style="width: 600px; max-width: 100%; height: 400px;"></div>
-  <p class="ex1">Figure 1: Speeds of the two X-43A flights in 2004 and the LAPCAT A2 design speed. Sources: NASA (2025); Verstraete, Sharifzadeh and Hendrick (2012).</p>
 
   <h4>Challenges for passenger flights</h4>
   <h5>Heat and structures</h5>
   <p class="ex1" id="Analysis_InText_2">
-A heat load of just a few seconds is not enough for a passenger aircraft to cope with. That was the case with the X-43a at Mach 10. It had to be protected thermally, around the leading edges of the fins: NASA (2025) reported that the heating of the Mach 7 vehicle (NASA) was about double that of it. The LAPCAT A2 is one such example of a problem. It is a concept Mach 5 airliner designed by Reaction Engines that can transport 300 passengers for 18,700 km (Verstraete, Sharifzadeh and Hendrick, 2012). The leading edges and nose would be around 750 K for the flight (Verstraete, Sharifzadeh and Hendrick, 2012). Heat weakens materials, making them less stiff, leading to stress. Aluminium was the limiting factor on Concorde at Mach 2.2. Not only is it not an option here, but it also wouldn’t be at any other location. Titanium alloys are the materials of choice (Verstraete, Sharifzadeh and Hendrick, 2012), so the study found skin buckling was the main factor in wing weight. The lightest design was less than 20 tons.
+    A heat load of just a few seconds is not enough for a passenger aircraft to cope with. That was the case with the X-43a at Mach 10. It had to be protected thermally, around the leading edges of the fins: NASA (2025) reported that the heating of the Mach 7 vehicle (NASA) was about double that of it. The LAPCAT A2 is one such example of a problem. It is a concept Mach 5 airliner designed by Reaction Engines that can transport 300 passengers for 18,700 km (Verstraete, Sharifzadeh and Hendrick, 2012). The leading edges and nose would be around 750 K for the flight (Verstraete, Sharifzadeh and Hendrick, 2012). Heat weakens materials, making them less stiff, leading to stress. Aluminium was the limiting factor on Concorde at Mach 2.2. Not only is it not an option here, but it also wouldn’t be at any other location. Titanium alloys are the materials of choice (Verstraete, Sharifzadeh and Hendrick, 2012), so the study found skin buckling was the main factor in wing weight. The lightest design was less than 20 tons.
   </p>
 
   <h5>Fuel and environment</h5>
   <p class="ex1" id="Analysis_InText_3">
-The A2 runs on hydrogen. That fuel fills most of its 139m fuselage and 32m of that is passenger cabin (Verstraete, Sharifzadeh and Hendrick, 2012). The LAPCAT study concluded that hydrogen would play a role in making long-range high-speed flight work (European Commission, n.d.). Table 1 compares this concept with the X-43A.
+    The A2 runs on hydrogen. That fuel fills most of its 139m fuselage and 32m of that is passenger cabin (Verstraete, Sharifzadeh and Hendrick, 2012). The LAPCAT study concluded that hydrogen would play a role in making long-range high-speed flight work (European Commission, n.d.). Table 1 compares this concept with the X-43A.
   </p>
 
-  <style>
-    p.ex1 {
-      margin-left: 250px;
-    }
- 
-    p.ex1 + table {
-      margin-left: 250px;
-      width: auto;
-    }
-    @media (max-width: 800px) {
-      p.ex1 { margin-left: 0; }
-      table { width: 100%; }
-      p.ex1 + table { margin-left: 0; width: 100%; }
-    }
-  </style>
   <p class="ex1"><b>Table 1. Comparison of the X-43A research vehicle and the LAPCAT A2 airliner concept.</b></p>
   <table>
     <tr>
@@ -173,11 +163,11 @@ The A2 runs on hydrogen. That fuel fills most of its 139m fuselage and 32m of th
 
   <h4>Economic viability</h4>
   <p class="ex1" id="Analysis_InText_4">
-Economic viability is the thing to judge from the sources here. There is no mention of ticket prices or running costs all. The sources do show that cost and reliability are the two things that drive the design.
+    Economic viability is the thing to judge from the sources here. There is no mention of ticket prices or running costs all. The sources do show that cost and reliability are the two things that drive the design.
     <br><br>
-The environmental effects are also not settled. ESAs HEXAFLY project is looking at how to cut the boom. It is also looking at what high altitude emissions of water vapour, CO2 and nitrogen oxides do to the stratosphere (ESA, n.d.). Until those results come in, we cannot say it is environmentally viable.
+    The environmental effects are also not settled. ESAs HEXAFLY project is looking at how to cut the boom. It is also looking at what high altitude emissions of water vapour, CO2 and nitrogen oxides do to the stratosphere (ESA, n.d.). Until those results come in, we cannot say it is environmentally viable.
     <br><br>
-The A2 would have weighed 400 tonnes at take-off, about 50% of its empty weight. Active cooling was ruled out. The level of redundancy needed for reliability, plus the cost of making it, made it simply not viable for airline type operation (Verstraete, Sharifzadeh and Hendrick, 2012). ESA (n.d.) adds that civil high-speed transport has always been limited by either a short range or by too much fuel burn. Again, economic viability cannot be judged at this point.
+    The A2 would have weighed 400 tonnes at take-off, about 50% of its empty weight. Active cooling was ruled out. The level of redundancy needed for reliability, plus the cost of making it, made it simply not viable for airline type operation (Verstraete, Sharifzadeh and Hendrick, 2012). ESA (n.d.) adds that civil high-speed transport has always been limited by either a short range or by too much fuel burn. Again, economic viability cannot be judged at this point.
   </p>
 
   <hr>
@@ -185,7 +175,7 @@ The A2 would have weighed 400 tonnes at take-off, about 50% of its empty weight.
   <!-- ////////////////////////////// Conclusion ////////////////////////////// -->
   <h3 id="Conclusion">Conclusion</h3>
   <p class="ex1" id="Conclusion_InText">
-This paper asked if hypersonic passenger flight is feasible with technology. The answer is that it is technically possible, just not viable yet. Air-breathing hypersonic flight has been shown, but only on a very small, uncrewed vehicle for about 10 seconds. A passenger aircraft would need to survive heat for many hours. The environmental impact and cost are unknown. The biggest gap is the jump from short demo flights to steady, repeatable service. The future of this will depend on flight tests, like ESAs plans to use flight tests to check if passenger concepts can work (ESA, n.d.). It will also depend on cost data being published.
+    This paper asked if hypersonic passenger flight is feasible with technology. The answer is that it is technically possible, just not viable yet. Air-breathing hypersonic flight has been shown, but only on a very small, uncrewed vehicle for about 10 seconds. A passenger aircraft would need to survive heat for many hours. The environmental impact and cost are unknown. The biggest gap is the jump from short demo flights to steady, repeatable service. The future of this will depend on flight tests, like ESAs plans to use flight tests to check if passenger concepts can work (ESA, n.d.). It will also depend on cost data being published.
   </p>
 
   <hr>
