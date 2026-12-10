@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 
-  <!-- Styling: navy #1F3A5F and red #C8102E, matching the presentation -->
   <style>
     :root {
       --navy: #1F3A5F;
@@ -30,7 +29,7 @@
       line-height: 1.7;
     }
 
-    /* Surrey banner image */
+
     .banner-img {
       background: #FFFFFF;
       text-align: center;
@@ -43,7 +42,6 @@
       margin: 0 auto;
     }
 
-    /* Hero header */
     .hero {
       background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
       color: #FFFFFF;
@@ -76,7 +74,7 @@
       color: #E3E9F2;
     }
 
-    /* Layout */
+
     .container {
       max-width: 860px;
       margin: 0 auto;
@@ -118,7 +116,6 @@
     a { color: var(--navy); }
     a:hover { color: var(--red); }
 
-    /* Table of contents */
     .toc h2 { font-size: 22px; }
     .toc ul {
       list-style: none;
@@ -145,7 +142,7 @@
       color: #FFFFFF;
     }
 
-    /* Table 1 */
+
     .caption {
       font-weight: 700;
       color: var(--navy);
@@ -180,7 +177,7 @@
       margin: 10px 0 0 0;
     }
 
-    /* References */
+
     .refs p {
       padding-left: 22px;
       text-indent: -22px;
@@ -188,7 +185,6 @@
       word-break: break-word;
     }
 
-    /* Presentation video */
     .video-wrap video {
       width: 100%;
       max-width: 800px;
@@ -199,7 +195,6 @@
       background: #000000;
     }
 
-    /* Footer with timestamp and word count */
     .footer {
       background: var(--navy);
       color: #E3E9F2;
@@ -397,7 +392,7 @@
     <section class="card video-wrap">
       <h2>Conference presentation</h2>
       <p>Is Hypersonic Passenger Flight Viable with Current Technology?</p>
-      <video src="ENG0018 Presentation.mp4" width="800" height="450" controls>
+      <video src="ENG0018_Presentation(1).mp4" width="800" height="450" controls>
       </video>
     </section>
 
@@ -415,9 +410,9 @@
   <!-- //////////////////////////////////////////////////////////////////////////////// -->
   <script>
     async function getLastUpdatedTime() {
-      const username = 'FEPSFY6973246';   // replace with your own details
-      const repo = 'FEPSFY6973246';       // replace with your own details
-
+      const username = 'FEPSFY6973246';
+      const repo = 'FEPSFY6973246';
+      
       const url = `https://api.github.com/repos/${username}/${repo}/commits`;
 
       try {
@@ -431,7 +426,7 @@
         const commits = await response.json();
         if (commits && commits.length > 0) {
           const lastCommitDate = new Date(commits[0].commit.committer.date);
-          // Displaying the time on load
+
           document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
         } else {
           document.getElementById('last-updated').innerText = 'No commits found in the repository.';
@@ -442,7 +437,6 @@
       }
     }
 
-    // Function to verify the last update time by re-fetching it from the API
     async function verifyLastUpdatedTime() {
       document.getElementById('last-updated').innerText = 'Verifying...';
       await getLastUpdatedTime();
@@ -454,18 +448,16 @@
   <!-- ////////////////////////////// Word count function ////////////////////////////// -->
   <!-- //////////////////////////////////////////////////////////////////////////////// -->
   <script>
-    // Function to calculate the word count for a specified section
+
     function displayWordCount(sectionId) {
-      // Get the text content from the specified section
+
       const text = document.getElementById(sectionId).textContent;
-      // Split text into words based on spaces and filter out any empty strings
+
       const wordArray = text.trim().split(/\s+/);
-      // Return the word count for summing purposes
+
       return wordArray.length;
     }
 
-    // Function to calculate and display total word count from selected sections
-    // (Introduction, Analysis and discussion, Conclusion: after the Abstract, before the References)
     function displayTotalWordCount() {
       const IntroductionCount = displayWordCount("Introduction_InText");
       const Analysis1Count = displayWordCount("Analysis_InText_1");
@@ -474,14 +466,13 @@
       const Analysis4Count = displayWordCount("Analysis_InText_4");
       const ConclusionCount = displayWordCount("Conclusion_InText");
 
-      // Calculate the sum of all selected sections
       const totalWordCount = IntroductionCount + Analysis1Count + Analysis2Count + Analysis3Count + Analysis4Count + ConclusionCount;
 
-      // Display the total word count
+
       document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
     }
 
-    // Run both functions when the page loads (addEventListener so neither replaces the other)
+
     window.addEventListener('load', getLastUpdatedTime);
     window.addEventListener('load', displayTotalWordCount);
   </script>
